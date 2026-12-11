@@ -1,0 +1,163 @@
+<html>
+        <head><title>Downloaded HTML</title></head>
+        <body>
+            <pre style="white-space: pre-wrap; word-wrap: break-word;"><!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>STUDY WITH ASDP - Learn Today. Lead Tomorrow.</title>
+<style>
+*{box-sizing:border-box}:root{--bg:#0f172a;--card:#1e293b;--text:#f1f5f9;--muted:#94a3b8;--accent:#6366f1;--green:#22c55e;--red:#ef4444}
+body{margin:0;font-family:system-ui,sans-serif;background:var(--bg);color:var(--text);padding-bottom:95px}
+body.light{--bg:#f8fafc;--card:#fff;--text:#0f172a;--muted:#64748b}
+body.midnight{--bg:#020617;--card:#0f172a;--text:#e2e8f0;--accent:#8b5cf6}
+body.amoled{--bg:#000;--card:#0a0a0a;--text:#fff;--accent:#00e5ff}
+#splash{position:fixed;inset:0;background:linear-gradient(135deg,#0f172a,#4f46e5,#0f172a);z-index:999;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;transition:opacity .6s}
+#splash.hide{opacity:0;pointer-events:none}
+.splash-logo{font-size:42px;font-weight:900}.splash-logo span{color:#a5b4fc}
+.splash-tag{color:#c7d2fe;margin-top:8px}.splash-load{width:180px;height:8px;background:#ffffff22;border-radius:20px;margin-top:24px;overflow:hidden}.splash-load i{display:block;height:100%;width:0%;background:#fff;border-radius:20px;animation:load 1.8s forwards}@keyframes load{to{width:100%}}
+header{padding:16px;position:sticky;top:0;background:var(--bg);z-index:10}
+.logo{font-size:25px;font-weight:900}.logo span{color:var(--accent)}.tag{color:var(--muted);font-size:12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px 16px}
+.card{background:var(--card);border-radius:20px;padding:16px}.card.full{grid-column:1/-1}.big{font-size:25px;font-weight:800}.muted{color:var(--muted);font-size:13px}
+button{border:0;border-radius:12px;padding:11px 14px;font-weight:700;cursor:pointer;background:var(--accent);color:#fff}
+button.ghost{background:transparent;border:1.5px solid var(--accent);color:var(--text)}button.small{padding:6px 10px;font-size:13px}
+input,textarea,select{width:100%;padding:12px;border-radius:12px;border:1px solid #334155;background:var(--bg);color:var(--text);margin:6px 0;outline:none}
+.task{display:flex;gap:8px;align-items:center;padding:9px 0;border-bottom:1px solid #33415533}.task.done span{text-decoration:line-through;opacity:.5}
+.timer{font-size:44px;font-weight:900;text-align:center}
+nav{position:fixed;bottom:0;left:0;right:0;background:var(--card);display:flex;justify-content:space-around;padding:10px 2px calc(10px + env(safe-area-inset-bottom));border-top:1px solid #33415533;z-index:20;overflow-x:auto}
+nav button{background:transparent;color:var(--muted);font-size:10px;padding:6px;min-width:52px}nav button.active{color:var(--accent)}
+.page{display:none}.page.active{display:block}.badge{background:var(--green);color:#fff;padding:3px 8px;border-radius:20px;font-size:11px}
+.flex{display:flex;gap:8px;flex-wrap:wrap}.progress{height:10px;background:#33415555;border-radius:20px;overflow:hidden;margin-top:8px}.progress i{display:block;height:100%;background:var(--accent)}
+.flash-inner{background:var(--accent);color:#fff;border-radius:20px;padding:26px;text-align:center;min-height:120px;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:700;cursor:pointer}
+.habit{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid #33415533}
+.chip{background:#33415555;padding:5px 10px;border-radius:20px;font-size:12px}
+iframe{width:100%;height:220px;background:#fff;border-radius:12px;border:0}
+.bar{display:flex;align-items:end;gap:8px;height:120px;margin-top:10px}.bar div{flex:1;background:var(--accent);border-radius:8px 8px 0 0;text-align:center;color:#fff;font-size:11px;padding-top:6px}
+.periodic{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}.periodic div{background:var(--accent);padding:10px 4px;border-radius:10px;text-align:center;font-size:12px;font-weight:700;cursor:pointer}
+.voice-btn{position:fixed;right:14px;bottom:85px;z-index:30;width:56px;height:56px;border-radius:50%;background:var(--red);font-size:24px;box-shadow:0 10px 25px rgba(0,0,0,.4)}
+.voice-btn.listening{background:var(--green);animation:pulse 1s infinite}@keyframes pulse{0%{transform:scale(1)}50%{transform:scale(1.1)}100%{transform:scale(1)}}
+</style></head>
+<body>
+<div id="splash"><div style="font-size:64px">📚</div><div class="splash-logo">STUDY <span>WITH ASDP</span></div><div class="splash-tag">Learn Today. Lead Tomorrow.</div><div class="splash-load"><i></i></div><div class="splash-tag" style="margin-top:12px;font-size:12px">Loading your personal universe...</div></div>
+<header><div class="logo">STUDY <span>WITH ASDP</span></div><div class="tag">Learn Today. Lead Tomorrow. • <span id="date"></span> • <span id="clock"></span></div></header>
+<div id="p-home" class="page active"><div class="grid">
+<div class="card"><div class="muted">Namaste, Sanket 👋</div><div class="big">Let's Study</div><div class="muted">Goal: <b id="goalTxt">2 hrs</b> • XP: <b id="xp">0</b> • Level: <b id="lvl">1</b></div><div class="progress"><i id="goalBar" style="width:0%"></i></div></div>
+<div class="card"><div class="muted">🔥 Streak</div><div class="big"><span id="streak">1</span> Day</div><div class="muted">Focus: <b id="totalFocus">0 min</b></div><div class="muted">Done: <b id="doneCount">0</b></div></div>
+<div class="card full"><div class="muted">⏱️ FOCUS TIMER</div><div class="timer" id="timer">25:00</div><div class="flex" style="justify-content:center"><button onclick="startTimer()">Start</button><button class="ghost" onclick="stopTimer()">Pause</button><button class="ghost" onclick="resetTimer()">Reset</button></div></div>
+<div class="card full"><div style="display:flex;justify-content:space-between"><b>✅ Today's Tasks</b><span class="badge" id="taskCount">0 left</span></div><input id="taskIn" placeholder="Naya task..."><button onclick="addTask()">+ Add Task</button><div id="taskList"></div></div>
+<div class="card full"><b>🎯 Goal</b><input id="goalIn2" placeholder="Goal..."><button onclick="addGoal()">+ Add Goal</button><div id="goalList"></div></div>
+<div class="card full"><b>📝 Quick Notes</b><textarea id="noteIn" rows="2" placeholder="Jaldi likho..."></textarea><button onclick="saveNote()">Save Note</button><div id="noteList"></div></div>
+<div class="card full"><b>🎤 Voice Command</b><p class="muted">Mic dabao aur bolo: Open Planner, Start Timer, Open Notes, Show Progress, Open Exam</p><div id="voiceOut" class="muted">Mic dabao aur bolo...</div></div>
+<div class="card full"><b>💡 Motivation</b><p id="quote">Discipline beats motivation. Aaj 1 chapter pakka kar.</p><button class="ghost" onclick="newQuote()">New Quote ↻</button></div>
+</div></div>
+<div id="p-plan" class="page"><div class="grid">
+<div class="card full"><b>📅 Planner</b><div id="planList"></div></div>
+<div class="card full"><b>🔥 Habit Tracker</b><input id="habitIn" placeholder="Habit..."><button onclick="addHabit()">+ Add Habit</button><div id="habitList"></div></div>
+<div class="card full"><b>📊 Analytics (Real Data)</b><div class="bar"><div id="b1" style="height:30%">Focus</div><div id="b2" style="height:30%">Tasks</div><div id="b3" style="height:30%">XP</div><div id="b4" style="height:30%">Habits</div></div><div id="anaTxt"></div></div>
+</div></div>
+<div id="p-academy" class="page"><div class="grid">
+<div class="card full"><b>📚 Academy</b><select id="cls"><option>Class 9</option><option>Class 10</option><option>Class 11</option><option>Class 12</option></select><input id="chap" placeholder="Chapter name"><button onclick="addChapter()">+ Add Chapter</button><div id="chapList"></div></div>
+<div class="card full"><b>🃏 Flashcards</b><input id="fcQ" placeholder="Question"><input id="fcA" placeholder="Answer"><button onclick="addFC()">+ Add Flashcard</button><div id="fcArea" style="margin-top:12px"></div><div class="flex" style="margin-top:10px"><button class="ghost" onclick="prevFC()">← Prev</button><button class="ghost" onclick="nextFC()">Next →</button><button onclick="fcKnown()">Yaad Hai ✓ +5 XP</button></div></div>
+<div class="card full"><b>📁 Library</b><input id="libName" placeholder="Book / PDF name"><input id="libNote" placeholder="Note / Page no."><button onclick="addLib()">+ Add to Library</button><div id="libList"></div></div>
+</div></div>
+<div id="p-exam" class="page"><div class="grid"><div class="card full"><b>🎯 Exam Arena</b><input id="q" placeholder="Question"><input id="opt" placeholder="Options comma se: A,B,C,D"><input id="ans" placeholder="Correct Answer"><button onclick="addQ()">+ Save Question</button><button class="ghost" onclick="startQuiz()">Start Quiz ▶</button><div id="quizArea"></div><div id="mistakeBox"></div></div></div></div>
+<div id="p-dev" class="page"><div class="grid">
+<div class="card full"><b>💻 Developer Studio</b><textarea id="codeIn" rows="6"><h1 style="color:#6366f1">Hello ASDP 👋</h1><p>Ye mera pehla code hai.</p><button onclick="alert('Kaam kar gaya!')">Click Me</button></textarea><button onclick="runCode()">▶ Run Code</button><iframe id="preview"></iframe></div>
+<div class="card full"><b>🧮 Tools</b><label>Calculator</label><input id="calcIn" placeholder="e.g. 12*5+20"><button onclick="calc()">Calculate</button><div id="calcOut" class="muted"></div><label>KM to Meter</label><input id="unitIn" type="number" placeholder="KM"><button class="ghost" onclick="conv()">Convert</button><div id="unitOut" class="muted"></div><label>JSON Formatter</label><textarea id="jsonIn" rows="2" placeholder='{"name":"Sanket"}'></textarea><button class="ghost" onclick="fmtJson()">Format JSON</button><div id="jsonOut" class="muted"></div></div>
+<div class="card full"><b>🧪 Experiment Lab</b><div class="periodic" id="periodic"></div><div id="elemOut" class="muted" style="margin-top:8px">Element pe click karo</div><p style="margin-top:14px"><b>Ohm's Law - V = I × R</b></p><input id="cur" type="number" placeholder="Current I"><input id="res" type="number" placeholder="Resistance R"><button class="ghost" onclick="ohm()">Calculate Voltage</button><div id="ohmOut" class="muted"></div></div>
+</div></div>
+<div id="p-ai" class="page"><div class="grid"><div class="card full" style="text-align:center"><b>🤖 ASDP AI HUB</b><p>Local AI Engine: <b style="color:var(--red)">Not Configured</b></p><p class="muted">Fake chatbot nahi. Phase 5 me local model connect karenge.</p><button class="ghost" onclick="alert('AI Engine abhi setup nahi hai.')">Check Engine</button></div></div></div>
+<div id="p-set" class="page"><div class="grid">
+<div class="card full" style="text-align:center"><div style="font-size:56px">👤</div><b style="font-size:20px" id="profileName">Sanket Singh</b><br><span class="muted">@offx.sanket28 • Lucknow, UP</span><br><span class="chip">Level <span id="lvl2">1</span> • <span id="xp2">0</span> XP</span><input id="myName" placeholder="Apna naam badlo..."><button onclick="saveProfile()">Save Profile</button></div>
+<div class="card full"><b>⚙️ Settings</b><label>Theme</label><select onchange="setTheme(this.value)"><option value="">Dark</option><option value="light">Light</option><option value="midnight">Midnight</option><option value="amoled">AMOLED</option></select><label>Daily Goal Hours</label><input id="goalHours" type="number" value="2" onchange="localStorage.asdp_goal=this.value;loadAll()"><div class="flex" style="margin-top:10px"><button onclick="exportData()">⬇ Backup</button><button class="ghost" onclick="document.getElementById('file').click()">⬆ Restore</button><input type="file" id="file" hidden onchange="importData(event)"><button class="ghost" style="color:var(--red);border-color:var(--red)" onclick="if(confirm('Sab delete?')){localStorage.clear();location.reload()}">Reset</button></div><p class="muted">Version: FINAL v4.0 ALL-IN-ONE • Local Only</p></div></div></div>
+<button class="voice-btn" id="voiceBtn" onclick="startVoice()">🎤</button>
+<nav>
+<button class="active" id="nav-home" onclick="show('p-home',this)">🏠<br>Home</button>
+<button id="nav-plan" onclick="show('p-plan',this)">📅<br>Planner</button>
+<button id="nav-academy" onclick="show('p-academy',this)">📚<br>Academy</button>
+<button id="nav-exam" onclick="show('p-exam',this)">🎯<br>Exam</button>
+<button id="nav-dev" onclick="show('p-dev',this)">💻<br>Dev/Lab</button>
+<button id="nav-ai" onclick="show('p-ai',this)">🤖<br>AI</button>
+<button id="nav-set" onclick="show('p-set',this)">⚙️<br>Settings</button>
+</nav>
+<script>
+setTimeout(()=>{document.getElementById('splash').classList.add('hide')},1900);
+let tasks=JSON.parse(localStorage.asdp_tasks||'[]'), notes=JSON.parse(localStorage.asdp_notes||'[]'), chaps=JSON.parse(localStorage.asdp_chaps||'[]'), qs=JSON.parse(localStorage.asdp_qs||'[]'), goals=JSON.parse(localStorage.asdp_goals||'[]'), habits=JSON.parse(localStorage.asdp_habits||'[]'), fcs=JSON.parse(localStorage.asdp_fcs||'[]'), mistakes=JSON.parse(localStorage.asdp_mist||'[]'), libs=JSON.parse(localStorage.asdp_libs||'[]');
+let sec=25*60, timerInt=null, focusMin=parseInt(localStorage.asdp_focus||0), xp=parseInt(localStorage.asdp_xp||0), fcIdx=0, fcShowAns=false;
+function show(id,btn){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));if(btn)btn.classList.add('active')}
+function goPage(id,navId){show(id,document.getElementById(navId))}
+function save(){localStorage.asdp_tasks=JSON.stringify(tasks);localStorage.asdp_notes=JSON.stringify(notes);localStorage.asdp_chaps=JSON.stringify(chaps);localStorage.asdp_qs=JSON.stringify(qs);localStorage.asdp_goals=JSON.stringify(goals);localStorage.asdp_habits=JSON.stringify(habits);localStorage.asdp_fcs=JSON.stringify(fcs);localStorage.asdp_mist=JSON.stringify(mistakes);localStorage.asdp_libs=JSON.stringify(libs);localStorage.asdp_focus=focusMin;localStorage.asdp_xp=xp;loadAll()}
+function loadAll(){
+ document.getElementById('date').innerText=new Date().toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long'});
+ document.getElementById('xp').innerText=xp; document.getElementById('lvl').innerText=Math.floor(xp/100)+1; document.getElementById('totalFocus').innerText=focusMin+' min';
+ document.getElementById('goalTxt').innerText=(localStorage.asdp_goal||2)+' hrs';
+ let done=tasks.filter(t=>t.done).length; document.getElementById('doneCount').innerText=done;
+ document.getElementById('goalBar').style.width=tasks.length?(done/tasks.length*100)+'%':'0%';
+ document.getElementById('taskCount').innerText=(tasks.length-done)+' left';
+ let tHtml=tasks.map((t,i)=>`<div class="task ${t.done?'done':''}"><input type="checkbox" ${t.done?'checked':''} onchange="tasks[${i}].done=!tasks[${i}].done;if(tasks[${i}].done)xp+=5;save()"><span style="flex:1">${t.text}</span><button class="ghost small" onclick="tasks.splice(${i},1);save()">✕</button></div>`).join('')||'<p class="muted">Koi task nahi.</p>';
+ document.getElementById('taskList').innerHTML=tHtml; document.getElementById('planList').innerHTML=tHtml;
+ document.getElementById('noteList').innerHTML=notes.map((n,i)=>`<div style="background:var(--bg);padding:10px;border-radius:12px;margin-top:6px">${n} <span style="float:right;cursor:pointer" onclick="notes.splice(${i},1);save()">✕</span></div>`).join('');
+ document.getElementById('chapList').innerHTML=chaps.map((c,i)=>`<div class="task"><span style="flex:1">${c.cls} • ${c.name}</span><button class="small" onclick="chaps.splice(${i},1);xp+=10;save()">Done ✓</button></div>`).join('');
+ document.getElementById('goalList').innerHTML=goals.map((g,i)=>`<div class="task"><span style="flex:1">${g}</span><button class="small" onclick="goals.splice(${i},1);xp+=20;save()">Achieved 🏆</button></div>`).join('')||'<p class="muted">Koi goal nahi.</p>';
+ document.getElementById('habitList').innerHTML=habits.map((h,i)=>`<div class="habit"><span>🔥 ${h.name} <span class="chip">${h.streak} day</span></span><div class="flex"><button class="small" onclick="habits[${i}].streak++;xp+=5;save()">Done ✓</button><button class="ghost small" onclick="habits.splice(${i},1);save()">✕</button></div></div>`).join('')||'<p class="muted">Koi habit nahi.</p>';
+ document.getElementById('libList').innerHTML=libs.map((l,i)=>`<div class="task"><span style="flex:1">📄 ${l.name}<br><small class="muted">${l.note}</small></span><button class="ghost small" onclick="libs.splice(${i},1);save()">✕</button></div>`).join('')||'<p class="muted">Library khali hai.</p>';
+ renderFC();
+ document.getElementById('mistakeBox').innerHTML=mistakes.length?`<b>❌ Mistake Bank (${mistakes.length})</b><br>`+mistakes.map(m=>`<div class="muted">• ${m}</div>`).join(''):'';
+ let h1=Math.min(100,focusMin), h2=tasks.length?done/tasks.length*100:0, h3=Math.min(100,xp), h4=habits.reduce((a,h)=>a+h.streak,0)*10;
+ document.getElementById('b1').style.height=Math.max(15,h1)+'%'; document.getElementById('b2').style.height=Math.max(15,h2)+'%'; document.getElementById('b3').style.height=Math.max(15,h3)+'%'; document.getElementById('b4').style.height=Math.max(15,Math.min(100,h4))+'%';
+ document.getElementById('anaTxt').innerHTML=`<p class="muted">Focus: ${focusMin} min • Tasks: ${done}/${tasks.length} • XP: ${xp}</p>`;
+ let els=[['H','Hydrogen',1],['He','Helium',2],['Li','Lithium',3],['C','Carbon',6],['O','Oxygen',8],['Na','Sodium',11],['Mg','Magnesium',12],['Al','Aluminium',13],['Ca','Calcium',20],['Fe','Iron',26],['Cu','Copper',29],['Zn','Zinc',30],['Ag','Silver',47],['Au','Gold',79],['Pb','Lead',82],['U','Uranium',92]];
+ document.getElementById('periodic').innerHTML=els.map(e=>`<div onclick="document.getElementById('elemOut').innerText='${e[1]} (${e[0]}) - Atomic No. ${e[2]}'">${e[0]}</div>`).join('');
+}
+function addTask(){let v=document.getElementById('taskIn').value.trim();if(!v) return alert('Task likh');tasks.push({text:v,done:false});document.getElementById('taskIn').value='';save()}
+function saveNote(){let v=document.getElementById('noteIn').value.trim();if(!v) return;notes.unshift(v);document.getElementById('noteIn').value='';save()}
+function addGoal(){let v=document.getElementById('goalIn2').value.trim();if(!v) return;goals.push(v);document.getElementById('goalIn2').value='';save()}
+function addHabit(){let v=document.getElementById('habitIn').value.trim();if(!v) return;habits.push({name:v,streak:0});document.getElementById('habitIn').value='';save()}
+function addChapter(){let n=document.getElementById('chap').value.trim();if(!n) return;chaps.push({cls:document.getElementById('cls').value,name:n});document.getElementById('chap').value='';save()}
+function addLib(){let n=document.getElementById('libName').value.trim(),nt=document.getElementById('libNote').value.trim();if(!n) return alert('Naam likh');libs.push({name:n,note:nt});document.getElementById('libName').value='';document.getElementById('libNote').value='';save()}
+function addFC(){let q=document.getElementById('fcQ').value.trim(),a=document.getElementById('fcA').value.trim();if(!q||!a) return alert('Dono bhar');fcs.push({q,a});document.getElementById('fcQ').value='';document.getElementById('fcA').value='';fcIdx=fcs.length-1;save()}
+function renderFC(){if(!fcs.length){document.getElementById('fcArea').innerHTML='<p class="muted">Koi flashcard nahi.</p>';return}let c=fcs[fcIdx];document.getElementById('fcArea').innerHTML=`<div><div class="flash-inner" onclick="fcShowAns=!fcShowAns;renderFC()">${fcShowAns?'✅ '+c.a:'❓ '+c.q+'<br><small style=font-size:12px>(Tap to flip)</small>'}</div></div><p class="muted" style="text-align:center">Card ${fcIdx+1} / ${fcs.length}</p>`}
+function nextFC(){if(!fcs.length) return;fcIdx=(fcIdx+1)%fcs.length;fcShowAns=false;renderFC()}
+function prevFC(){if(!fcs.length) return;fcIdx=(fcIdx-1+fcs.length)%fcs.length;fcShowAns=false;renderFC()}
+function fcKnown(){xp+=5;save();nextFC()}
+function addQ(){let q=document.getElementById('q').value,o=document.getElementById('opt').value,a=document.getElementById('ans').value;if(!q||!o||!a) return alert('Sab bhar');qs.push({q,o:o.split(','),a});save();alert('Saved!')}
+function startQuiz(){if(!qs.length) return alert('Pehle question add kar');let html=qs.map((qq,i)=>`<div style="margin-top:12px"><b>${i+1}. ${qq.q}</b><br>${qq.o.map(op=>`<label style="display:block;margin:4px 0"><input type="radio" name="qq${i}" value="${op.trim()}"> ${op.trim()}</label>`).join('')}</div>`).join('')+`<button style="margin-top:12px" onclick="checkQuiz()">Check Score</button><div id="score"></div>`;document.getElementById('quizArea').innerHTML=html}
+function checkQuiz(){let s=0;mistakes=[];qs.forEach((qq,i)=>{let sel=document.querySelector(`input[name="qq${i}"]:checked`);if(sel&&sel.value==qq.a.trim()) s++;else mistakes.push(qq.q+' | Correct: '+qq.a)});xp+=s*10;document.getElementById('score').innerHTML=`<b>Score: ${s}/${qs.length} • +${s*10} XP</b>`;save()}
+function fmt(s){return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')}
+function startTimer(){if(timerInt) return;timerInt=setInterval(()=>{sec--;document.getElementById('timer').innerText=fmt(sec);if(sec<=0){clearInterval(timerInt);timerInt=null;focusMin+=25;xp+=10;alert('Pomodoro Complete! +10 XP');resetTimer();save()}},1000)}
+function stopTimer(){clearInterval(timerInt);timerInt=null}
+function resetTimer(){stopTimer();sec=25*60;document.getElementById('timer').innerText='25:00'}
+function setTheme(t){document.body.className=t;localStorage.asdp_theme=t}
+function newQuote(){let q=['Aaj ka 1 hour, kal ka topper banayega.','Roz thoda-thoda = bada result.','Phone side me, book haath me.','Learn Today. Lead Tomorrow.'];document.getElementById('quote').innerText=q[Math.floor(Math.random()*q.length)]}
+function runCode(){document.getElementById('preview').srcdoc=document.getElementById('codeIn').value}
+function calc(){try{document.getElementById('calcOut').innerText='Answer: '+eval(document.getElementById('calcIn').value)}catch(e){document.getElementById('calcOut').innerText='Galat calculation'}}
+function conv(){let v=parseFloat(document.getElementById('unitIn').value||0);document.getElementById('unitOut').innerText=v+' KM = '+(v*1000)+' Meter'}
+function fmtJson(){try{document.getElementById('jsonOut').innerText=JSON.stringify(JSON.parse(document.getElementById('jsonIn').value),null,2)}catch(e){document.getElementById('jsonOut').innerText='Invalid JSON'}}
+function ohm(){let i=parseFloat(document.getElementById('cur').value||0),r=parseFloat(document.getElementById('res').value||0);document.getElementById('ohmOut').innerText='Voltage V = '+(i*r)+' Volt'}
+function exportData(){let b=new Blob([JSON.stringify({tasks,notes,chaps,qs,goals,habits,fcs,mistakes,libs,focusMin,xp})],{type:'application/json'});let a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='asdp-backup.json';a.click()}
+function importData(e){let r=new FileReader();r.onload=()=>{let d=JSON.parse(r.result);tasks=d.tasks||[];notes=d.notes||[];chaps=d.chaps||[];qs=d.qs||[];goals=d.goals||[];habits=d.habits||[];fcs=d.fcs||[];mistakes=d.mistakes||[];libs=d.libs||[];focusMin=d.focusMin||0;xp=d.xp||0;save();alert('Restore ho gaya!')};r.readAsText(e.target.files[0])}
+function saveProfile(){let n=document.getElementById('myName').value.trim();if(n){localStorage.asdp_myname=n;document.getElementById('profileName').innerText=n;alert('Profile save ho gaya!')}}
+if(localStorage.asdp_myname) document.getElementById('profileName').innerText=localStorage.asdp_myname;
+function startVoice(){
+ let SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+ if(!SR){document.getElementById('voiceOut').innerText='Voice is browser me supported nahi hai. Chrome me try karo.';return}
+ let rec=new SR(); rec.lang='en-IN';
+ document.getElementById('voiceBtn').classList.add('listening'); document.getElementById('voiceOut').innerText='Sun raha hu... bolo...';
+ rec.onresult=(e)=>{let t=e.results[0][0].transcript.toLowerCase(); document.getElementById('voiceOut').innerText='Tune bola: '+t; document.getElementById('voiceBtn').classList.remove('listening');
+  if(t.includes('planner')||t.includes('plan')) goPage('p-plan','nav-plan');
+  else if(t.includes('timer')||t.includes('focus')){goPage('p-home','nav-home'); startTimer()}
+  else if(t.includes('notes')||t.includes('note')) goPage('p-home','nav-home');
+  else if(t.includes('exam')||t.includes('quiz')) goPage('p-exam','nav-exam');
+  else if(t.includes('progress')||t.includes('analytics')) goPage('p-plan','nav-plan');
+  else if(t.includes('academy')||t.includes('study')) goPage('p-academy','nav-academy');
+  else if(t.includes('developer')||t.includes('code')) goPage('p-dev','nav-dev');
+  else document.getElementById('voiceOut').innerText+=' | Samajh nahi aaya, dobara bolo.';
+ };
+ rec.onerror=()=>{document.getElementById('voiceBtn').classList.remove('listening'); document.getElementById('voiceOut').innerText='Mic me problem, dobara try karo.'};
+ rec.start();
+}
+setInterval(()=>{document.getElementById('clock').innerText=new Date().toLocaleTimeString('en-IN')},1000);
+document.body.className=localStorage.asdp_theme||'';loadAll();runCode();
+</script></body></html></pre>
+        </body>
+    </html>
